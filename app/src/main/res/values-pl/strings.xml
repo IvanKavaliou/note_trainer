@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Trener nut</string>
+    <string name="title">Jaka to nuta?</string>
+    <string name="treble">Wiolinowy</string>
+    <string name="bass">Basowy</string>
+    <string name="both">Oba</string>
+    <string name="next">Dalej</string>
+    <string name="right">Dobrze! To %1$s, %2$s.</string>
+    <string name="wrong">Źle. Poprawna odpowiedź: %1$s, %2$s.</string>
+    <string name="score">Poprawne: %1$d z %2$d</string>
+    <string-array name="octaves">
+        <item>oktawa wielka</item><item>oktawa mała</item><item>oktawa razkreślna</item><item>oktawa dwukreślna</item>
+    </string-array>
+</resources>

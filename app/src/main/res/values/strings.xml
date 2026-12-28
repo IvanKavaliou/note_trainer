@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Note Trainer</string>
+    <string name="title">Which note is this?</string>
+    <string name="treble">Treble</string>
+    <string name="bass">Bass</string>
+    <string name="both">Both</string>
+    <string name="next">Next</string>
+    <string name="right">Correct! It is %1$s, %2$s.</string>
+    <string name="wrong">Wrong. The answer is %1$s, %2$s.</string>
+    <string name="score">Correct: %1$d of %2$d</string>
+    <string-array name="octaves">
+        <item>great octave</item><item>small octave</item><item>one-line octave</item><item>two-line octave</item>
+    </string-array>
+</resources>

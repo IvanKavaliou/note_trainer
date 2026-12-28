@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Тренажёр нот</string>
+    <string name="title">Какая это нота?</string>
+    <string name="treble">Скрипичный</string>
+    <string name="bass">Басовый</string>
+    <string name="both">Оба</string>
+    <string name="next">Дальше</string>
+    <string name="right">Верно! Это %1$s, %2$s.</string>
+    <string name="wrong">Неверно. Правильный ответ: %1$s, %2$s.</string>
+    <string name="score">Правильно %1$d из %2$d</string>
+    <string-array name="octaves">
+        <item>большая октава</item><item>малая октава</item><item>первая октава</item><item>вторая октава</item>
+    </string-array>
+</resources>
