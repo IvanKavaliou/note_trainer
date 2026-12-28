@@ -3,10 +3,10 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 android {
-    namespace = "com.example.notetrainer"
+    namespace = "ivankavaliou.github.io.note_trainer"
     compileSdk = 35
     defaultConfig {
-        applicationId = "com.example.notetrainer"
+        applicationId = "ivankavaliou.github.io.note_trainer"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
