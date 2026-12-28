@@ -1,4 +1,4 @@
-package com.example.notetrainer
+package ivankavaliou.github.io.note_trainer
 
 import android.app.Activity
 import android.content.res.ColorStateList
@@ -8,6 +8,7 @@ import android.os.Bundle
 import android.view.Gravity
 import android.view.View
 import android.widget.*
+import ivankavaliou.github.io.note_trainer.R
 import java.util.Locale
 
 class MainActivity : Activity() {

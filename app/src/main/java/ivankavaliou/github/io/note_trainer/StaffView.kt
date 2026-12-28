@@ -1,4 +1,4 @@
-package com.example.notetrainer
+package ivankavaliou.github.io.note_trainer
 
 import android.content.Context
 import android.graphics.*
